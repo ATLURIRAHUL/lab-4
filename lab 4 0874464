@@ -1,0 +1,14 @@
+git clone https://github.com/<your-username>/<repo-name>.git
+cd <repo-name>
+git clone https://github.com/rahulatluri/python-data-project.git
+cd python-data-project
+git checkout -b feature/data-cleaning
+def clean_data(data):
+    """Removes empty values from the list"""
+    return [x for x in data if x]
+
+print(clean_data([1, None, 3, '', 5]))
+git add main.py
+git commit -m "PY-1 Added clean_data function to remove empty values"
+git push origin feature/data-cleaning
+PY-1: Merge data-cleaning feature to main
